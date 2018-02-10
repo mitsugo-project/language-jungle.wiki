@@ -5,7 +5,7 @@
 | `         |                 |        |                                                  |                       |                                    |        | 
 | 1         |                 | 49     | look                                             | あれ？                   |                                    |        | 
 | 2         |                 | 50     | what's that?                                     | みて                    |                                    |        | 
-| 3         |                 | 51     | can you see that?                                | 見えるかな？                |                                    | <-     | 
+| 3         |                 | 51     | can you see that?                                | 見えるかな？                |                                    |        | 
 | 4         |                 | 52     | wow                                              | 呼びかけてみようか？            |                                    |        | 
 | 5         |                 | 53     | Have you seen that?                              | 今のみたかな？               |                                    |        | 
 | 6         |                 | 54     | what is coming next                              | 次は何だろう？               |                                    |        | 
@@ -32,7 +32,7 @@
 | o         | owl             | 79     | owl                                              | ふくろう                  |                                    |        | 
 | p         | pig             | 80     | pig                                              | 豚                     |                                    |        | 
 | q         | banana          | 81     | banana                                           | バナナ                   |                                    |        | 
-| r         | butterfly       | 82     | butterfly                                        | ちょうちょう                |                                    | rabbit | 
+| r         | butterfly       | 82     | butterfly                                        | ちょうちょう                |                                    |        | 
 | s         | star            | 83     | star                                             | 星                     |                                    |        | 
 | t         | tiger           | 84     | tiger                                            | トラ                    |                                    |        | 
 | u         | panda           | 85     | panda                                            | パンダ                   |                                    |        | 
